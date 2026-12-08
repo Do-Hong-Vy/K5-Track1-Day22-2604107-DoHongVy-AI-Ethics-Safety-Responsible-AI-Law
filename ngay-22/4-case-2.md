@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Optum · Thuật toán quản lý chăm sóc sức khỏe Impact Pro thiên lệch chủng tộc (nghiên cứu Science 2019)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Optum (thuộc UnitedHealth Group) · Thuật toán thương mại quản lý chăm sóc sức khỏe dân số Impact Pro (ẩn danh nhà cung cấp trong bài báo *Science* [1] và được *Nature* [2] cùng *The Guardian* [3] xác định là sản phẩm của Optum) |
+| 2. Thời gian, địa điểm / bối cảnh | Công bố nghiên cứu kiểm định độc lập tháng 10/2019 · Mỹ · Thuật toán được các hệ thống bệnh viện và hãng bảo hiểm y tế sử dụng rộng rãi để chấm điểm nguy cơ bệnh nhân và phân bổ chương trình quản lý chăm sóc bổ sung (*high-risk care management*) |
+| 3. AI được dùng để làm gì | Dự đoán điểm rủi ro của từng bệnh nhân nhằm nhận diện những người có nhu cầu y tế phức tạp để đưa vào chương trình quản lý chăm sóc chuyên sâu, hỗ trợ thêm nguồn lực y tế [1] [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **(Đã xảy ra và được phát hiện qua kiểm định độc lập)** Nhóm nghiên cứu của Ziad Obermeyer và cộng sự (đăng trên *Science*) phát hiện thuật toán thương mại này mang thiên lệch chủng tộc nghiêm trọng dù không đưa biến chủng tộc vào làm đầu vào: ở cùng một mức điểm rủi ro do thuật toán chấm, bệnh nhân da đen thực tế mắc nhiều bệnh mạn tính không kiểm soát hơn đáng kể so với bệnh nhân da trắng. Nguyên nhân là thuật toán dùng **chi phí y tế dự đoán** làm biến đại diện (*proxy*) cho nhu cầu bệnh lý, trong khi bất bình đẳng tiếp cận y tế khiến chi phí chi cho bệnh nhân da đen vốn thấp hơn bệnh nhân da trắng có cùng mức bệnh [1] [2] [3]. |
+| 5. Số liệu có nguồn | Nếu loại bỏ thiên lệch của thuật toán (chuyển từ dự đoán chi phí sang phản ánh đúng mức độ bệnh), tỷ lệ bệnh nhân da đen được đưa vào nhóm nhận hỗ trợ chăm sóc bổ sung tăng từ 17,7% lên 46,5% [1] [2].<br>Ở cùng mức độ bệnh lý, hệ thống y tế chi trung bình ít hơn khoảng $1.800 mỗi năm cho bệnh nhân da đen so với bệnh nhân da trắng — dẫn tới việc thuật toán đánh giá thấp mức độ bệnh của họ [3].<br>Các thuật toán quản lý sức khỏe thương mại cùng loại như sản phẩm của Optum được ước tính áp dụng cho khoảng 200 triệu người mỗi năm tại Mỹ [2] [3]. |
+| 6. Nguồn | [1] "Dissecting racial bias in an algorithm used to manage the health of populations" (Z. Obermeyer, B. Powers, C. Vogeli, S. Mullainathan) · *Science* 366(6464), 447–453 (tóm tắt công khai trên PubMed, PMID: 31649194, DOI: 10.1126/science.aax2342) · 25/10/2019 · https://pubmed.ncbi.nlm.nih.gov/31649194/<br>[2] "Millions of black people affected by racial bias in health-care algorithms" (Heidi Ledford) · *Nature* 574, 608–609 (DOI: 10.1038/d41586-019-03228-6) · 24/10/2019 · https://www.nature.com/articles/d41586-019-03228-6<br>[3] "Healthcare algorithm used across America has dramatic racial biases" · The Guardian · 25/10/2019 · https://www.theguardian.com/society/2019/oct/25/healthcare-algorithm-racial-biases-optum |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Bản tóm tắt nghiên cứu gốc trên PubMed và *Science* [1] xác nhận thuật toán thương mại (dùng chi phí y tế thay cho mức độ bệnh) tạo thiên lệch chủng tộc lớn: ở cùng điểm rủi ro, bệnh nhân da đen nặng bệnh hơn bệnh nhân da trắng, và sửa thiên lệch sẽ nâng tỷ lệ bệnh nhân da đen được hỗ trợ bổ sung từ 17,7% lên 46,5%. *Nature* [2] và *The Guardian* [3] xác nhận sản phẩm thuộc Optum, chênh lệch chi phí khoảng $1.800/năm ở cùng mức bệnh và quy mô áp dụng dòng thuật toán này khoảng 200 triệu người Mỹ/năm.<br>**Nhận định của tôi:** Case này cho thấy chỉ loại bỏ biến chủng tộc khỏi dữ liệu đầu vào là không đủ — khi biến mục tiêu (chi phí y tế) đã chứa bất bình đẳng xã hội sẵn có, mô hình vẫn học và nhân rộng sự bất công trên quy mô lớn. Đây là nhận định của tôi khi đối chiếu với bài học về biến proxy trong buổi học.<br>**Chưa có bằng chứng:** Số ca biến chứng nặng hoặc tử vong cụ thể xảy ra trực tiếp do bị loại khỏi chương trình chăm sóc bổ sung trên toàn bộ các bệnh viện sử dụng Optum; chi tiết kiến trúc mô hình độc quyền và trọng số bên trong của Optum không được công bố trong các nguồn [1] [2] [3]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Thuật toán tự động chấm điểm rủi ro sức khỏe dựa trên lịch sử chi phí y tế để xếp hạng và quyết định bệnh nhân nào được đưa vào chương trình quản lý chăm sóc bổ sung cho nhóm nguy cơ cao. |
+| 2. Stakeholder bị ảnh hưởng | Bệnh nhân da đen mắc bệnh mạn tính (không trực tiếp dùng sản phẩm và không biết hồ sơ bị thuật toán chấm thấp); gia đình, người chăm sóc bệnh nhân (không dùng sản phẩm); bác sĩ và nhân viên quản lý ca bệnh tại bệnh viện (người sử dụng điểm rủi ro); Optum / UnitedHealth Group và các bệnh viện triển khai thuật toán. |
+| 3. Failure mode | **Thiên lệch (Bias / fairness)** — có căn cứ trực tiếp: bài báo *Science* [1] chứng minh thuật toán dùng biến proxy (chi phí y tế thay cho bệnh lý) khiến bệnh nhân da đen ở cùng điểm rủi ro thực tế có nhiều bệnh không kiểm soát hơn và chỉ chiếm 17,7% nhóm được hỗ trợ bổ sung thay vì 46,5%. |
+| 4. Layer bắt đầu lỗi | **Model (lựa chọn biến mục tiêu và dữ liệu huấn luyện)** — có căn cứ trực tiếp từ nghiên cứu [1] rằng thiên lệch bắt nguồn từ việc chọn nhãn dự đoán là chi phí y tế thay vì chỉ số sức khỏe thực tế. Phần kiến trúc kỹ thuật chi tiết độc quyền của Optum không được công bố; **giả thuyết bổ sung:** lớp **Giao diện (UX) và quy trình vận hành** tại các bệnh viện cũng thiếu cơ chế giám sát, đối chiếu công bằng theo nhóm nhân khẩu học trước khi dùng điểm rủi ro làm căn cứ phân bổ chăm sóc. |
+| 5. Harm xảy ra là gì? | **Bệnh nhân da đen mắc bệnh mạn tính:** bị đánh giá thấp mức độ bệnh và mất hơn một nửa suất tiếp cận chương trình chăm sóc bổ sung (chỉ đạt 17,7% thay vì 46,5%) [1] (đã xảy ra); nguy cơ bệnh mạn tính diễn tiến xấu hơn do thiếu can thiệp sớm (nguy cơ).<br>**Gia đình, người chăm sóc:** gánh nặng chăm sóc và chi phí tăng nếu bệnh trở nặng (nguy cơ).<br>**Bác sĩ và bệnh viện:** phân bổ sai nguồn lực chăm sóc dựa trên điểm rủi ro thiên lệch [1] [2] (đã xảy ra).<br>**Optum và các tổ chức y tế triển khai:** tổn hại uy tín và đối mặt với sự giám sát từ giới chuyên môn và cơ quan quản lý sau khi nghiên cứu công bố [2] [3] (đã xảy ra); rủi ro pháp lý về phân biệt đối xử (nguy cơ). |
+| 6. Harm lens | Opportunity loss (mất cơ hội tiếp cận chương trình chăm sóc y tế bổ sung) · Injury (nguy cơ sức khỏe suy giảm do chậm can thiệp) · Dignity loss (bất công mang tính hệ thống theo chủng tộc) |
+| 7. Severity | Cao — theo [1] và [2], thiên lệch trực tiếp tước bỏ quyền tiếp cận hỗ trợ y tế bổ sung của bệnh nhân mắc nhiều bệnh mạn tính phức tạp (những người thực tế đang nặng bệnh hơn ở cùng mức điểm rủi ro). |
+| 8. Scale | Rộng (cấp toàn hệ thống y tế Mỹ) — nguồn [2] và [3] dẫn ước tính các thuật toán quản lý sức khỏe thương mại cùng loại tác động tới khoảng 200 triệu người mỗi năm tại Mỹ (lưu ý: đây là quy mô dân số chịu ảnh hưởng chung của dòng thuật toán, còn số riêng bệnh nhân bị mất suất trên toàn nước Mỹ chưa được công bố chính xác). |
+| 9. Probability | Cao trong nhóm bệnh nhân da đen có nhu cầu chăm sóc phức tạp — nghiên cứu [1] cho thấy ở nhóm được chọn vào chương trình hỗ trợ bổ sung, tỷ lệ bệnh nhân da đen bị nén còn 17,7% thay vì 46,5% nếu loại bỏ thiên lệch (tức hơn một nửa nhóm đáng lẽ đủ điều kiện bị bỏ sót). |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity (Cao):** căn cứ từ mô tả trong [1] [2] về việc bệnh nhân nặng bệnh hơn bị mất suất hỗ trợ y tế bổ sung.<br>**Scale:** căn cứ vào con số ước tính khoảng 200 triệu người/năm tại Mỹ chịu tác động bởi các thuật toán thương mại cùng loại trong [2] [3], đồng thời nêu rõ chưa có thống kê tổng số bệnh nhân cụ thể bị loại sai trên toàn bộ các hệ thống y tế.<br>**Probability:** căn cứ trực tiếp từ mức chênh lệch 17,7% so với 46,5% trong nghiên cứu gốc [1].<br>**Frequency (Chưa đủ dữ liệu để đánh giá):** các nguồn [1] [2] [3] không công bố chu kỳ tái chấm điểm và số lượt bệnh nhân bị loại nhầm theo từng tháng hay từng quý tại các bệnh viện triển khai. |

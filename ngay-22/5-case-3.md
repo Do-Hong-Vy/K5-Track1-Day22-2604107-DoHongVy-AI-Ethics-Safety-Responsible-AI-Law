@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 — OpenAI Whisper trong công cụ ghi chép bệnh án y tế (như Nabla) · Bịa thông tin lâm sàng
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | OpenAI · Mô hình chuyển giọng nói thành văn bản **Whisper** (được các công ty y tế như **Nabla** tinh chỉnh và tích hợp vào trợ lý ghi chép, tóm tắt bệnh án tại bệnh viện và phòng khám) |
+| 2. Thời gian, địa điểm / bối cảnh | Năm 2024 (bài báo *Careless Whisper* đăng arXiv ngày 12/02/2024, cập nhật 03/05/2024 và công bố tại hội nghị ACM FAccT tháng 06/2024; điều tra của Associated Press công bố ngày 26/10/2024) · Mỹ và nhiều hệ thống y tế · Triển khai để tự động ghi chép hội thoại khám bệnh giữa bác sĩ và bệnh nhân bất chấp khuyến cáo của OpenAI không dùng Whisper trong lĩnh vực rủi ro cao |
+| 3. AI được dùng để làm gì | Chuyển lời thoại buổi khám bệnh thành văn bản và hỗ trợ soạn ghi chú, tóm tắt bệnh án điện tử cho nhân viên y tế [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **(Đã xảy ra trong nghiên cứu thực nghiệm và rà soát của kỹ sư; là nguy cơ lâm sàng lớn khi triển khai tại bệnh viện)** Các nhà nghiên cứu và lập trình viên phát hiện Whisper thường xuyên "bịa thông tin" (*hallucination*) — tự chèn nguyên cụm từ, câu nói, thậm chí thuốc, liệu pháp y tế giả tưởng, lời lẽ bạo lực hoặc bình luận kỳ thị không hề có trong bản ghi âm, đặc biệt khi xuất hiện khoảng lặng dài hoặc ở người nói mắc chứng thất ngôn (*aphasia*) [1] [2]. Đáng lo ngại hơn, một số công cụ y tế (như Nabla) tự động xóa file âm thanh gốc ngay sau khi chép lời vì lý do riêng tư, khiến bác sĩ không còn nguồn đối chiếu (*ground truth*) để kiểm tra câu bịa [2]. |
+| 5. Số liệu có nguồn | Nghiên cứu *Careless Whisper* đánh giá 13.140 đoạn âm thanh tách từ gần 40 giờ dữ liệu hội thoại (gồm 23 giờ giọng nói của người mắc chứng thất ngôn *aphasia*) qua Whisper API: khoảng 1% bản chép chứa câu hoặc cụm từ bịa hoàn toàn không có trong âm thanh gốc, và 38% số lỗi bịa này chứa tác hại rõ ràng (như bạo lực, gán ghép sai hoặc giả mạo thẩm quyền, chi tiết y khoa) [1].<br>Theo điều tra của Associated Press (26/10/2024), công cụ ghi chép y tế dựa trên Whisper của Nabla đã được hơn 30.000 nhân viên y tế tại khoảng 40 hệ thống y tế sử dụng để ghi chép ước tính 7 triệu lượt khám bệnh [2].<br>Cũng theo điều tra [2], một lập trình viên rà soát 26.000 bản chép tạo bằng Whisper ghi nhận hiện tượng bịa thông tin xuất hiện ở hầu hết các bản chép. |
+| 6. Nguồn | [1] "Careless Whisper: Speech-to-Text Hallucination Harms" (A. Koenecke, A. S. G. Choi, K. X. Mei, H. Schellmann, M. Sloane) · arXiv:2402.08021 (ACM FAccT '24, DOI: 10.1145/3630106.3658996) · 12/02/2024 (cập nhật 03/05/2024) · https://arxiv.org/abs/2402.08021<br>[2] "Researchers say an AI-powered transcription tool used in hospitals invents things no one ever said" (Garance Burke & Hilke Schellmann, Associated Press) · Pulitzer Center (đăng lại từ Associated Press) · 26/10/2024 · https://pulitzercenter.org/stories/researchers-say-ai-powered-transcription-tool-used-in-hospitals-invents-things-no-one-ever-said |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Nghiên cứu Koenecke et al. [1] xác nhận khoảng 1% trên 13.140 đoạn âm thanh qua Whisper API chứa câu bịa hoàn toàn và 38% lỗi bịa mang tác hại rõ ràng, ảnh hưởng mạnh hơn tới người nói có khoảng lặng dài hoặc mắc chứng thất ngôn. Điều tra AP [2] xác nhận công cụ dựa trên Whisper của Nabla phục vụ hơn 30.000 nhân viên y tế, 40 hệ thống y tế, ước tính 7 triệu lượt khám, và một số sản phẩm xóa bản ghi âm gốc sau khi chép lời.<br>**Nhận định của tôi:** Khi hệ thống tự động xóa âm thanh gốc sau khi tạo văn bản, bác sĩ bận rộn rất khó phát hiện các chi tiết bịa đặt tinh vi và dễ rơi vào trạng thái tin AI quá mức, biến lỗi mô hình thành rủi ro trực tiếp cho hồ sơ bệnh án; đây là nhận định của tôi từ thông tin hai nguồn.<br>**Chưa có bằng chứng:** Tỷ lệ lỗi bịa thực tế trên 7 triệu lượt khám chạy bằng phiên bản Whisper đã tinh chỉnh của Nabla (nhà cung cấp không công bố số liệu log nội bộ); hai nguồn cũng chưa đưa ra bằng chứng về một ca bệnh nhân cụ thể bị tử vong hay kê sai đơn trực tiếp do lỗi bịa của Whisper trong bệnh viện. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Sau buổi khám, mô hình Whisper chuyển đoạn ghi âm trao đổi bác sĩ–bệnh nhân (đặc biệt khi có khoảng lặng hoặc bệnh nhân nói chậm, thất ngôn) thành văn bản bệnh án và hệ thống xóa file âm thanh gốc trước khi bác sĩ kịp kiểm chứng từng chi tiết. |
+| 2. Stakeholder bị ảnh hưởng | Bệnh nhân (không trực tiếp vận hành công cụ, đặc biệt bệnh nhân thất ngôn hoặc nói ngắt quãng); bác sĩ và điều dưỡng ký duyệt hồ sơ bệnh án; bệnh viện, hệ thống y tế triển khai công cụ; công ty phát triển công cụ y tế (như Nabla) và nhà cung cấp mô hình nền tảng (OpenAI). |
+| 3. Failure mode | **Bịa thông tin (Hallucination)** — có căn cứ: nghiên cứu [1] và điều tra [2] ghi nhận Whisper tự thêm câu nói, liệu pháp, thuốc giả tưởng hoặc lời lẽ bạo lực không tồn tại trong âm thanh gốc.<br>**Tin AI quá mức (Over reliance)** — có căn cứ về điều kiện gây lỗi: nguồn [2] nêu một số công cụ xóa âm thanh gốc nên nhân viên y tế thiếu dữ liệu đối chiếu (*ground truth*) để kiểm tra bản chép AI. |
+| 4. Layer bắt đầu lỗi | **Model** — có căn cứ từ nghiên cứu [1] chứng minh bản thân mô hình ASR Whisper tạo câu bịa khi gặp khoảng lặng hoặc giọng nói thất ngôn.<br>**Giao diện (UX) và quy trình lưu trữ** — có căn cứ từ nguồn [2] về cơ chế tự xóa âm thanh gốc làm mất khả năng đối chiếu của bác sĩ.<br>**Giả thuyết bổ sung:** lớp **Safety system** hậu kiểm trên các sản phẩm y tế chưa đủ chặt để phát hiện và gắn cờ các cụm từ y khoa hoặc nội dung bất thường bị bịa trước khi đưa vào bản nháp bệnh án (nguồn không công bố chi tiết bộ lọc nội bộ của các hãng). |
+| 5. Harm xảy ra là gì? | **Bệnh nhân:** các bản chép kiểm thử đã xuất hiện nội dung bịa gồm thuốc, liệu pháp không có thật và phát ngôn bạo lực, kỳ thị [1] [2] (đã xảy ra trong kiểm thử và rà soát); trong bệnh án thực tế có nguy cơ dẫn tới chẩn đoán sai, điều trị sai hoặc gắn thông tin kỳ thị sai sự thật vào hồ sơ (nguy cơ).<br>**Bác sĩ và bệnh viện:** nguy cơ dựa vào bệnh án sai lệch, gánh trách nhiệm nghề nghiệp, pháp lý và tăng tải công việc rà soát [2] (nguy cơ).<br>**Đơn vị cung cấp công cụ (Nabla) và OpenAI:** đối mặt phản ứng công luận và cảnh báo an toàn từ giới nghiên cứu do triển khai trong lĩnh vực rủi ro cao [2] (đã xảy ra); rủi ro pháp lý, tuân thủ (nguy cơ). |
+| 6. Harm lens | Misinformation (bịa thông tin lâm sàng trong hồ sơ y tế) · Injury (nguy cơ điều trị sai nếu bệnh án ghi nhầm thuốc, triệu chứng) · Dignity loss (nguy cơ gán phát ngôn bạo lực, kỳ thị sai sự thật cho bệnh nhân, đặc biệt người thất ngôn) |
+| 7. Severity | Cao — nguồn [1] [2] chỉ ra các câu bịa có thể chèn liệu pháp, thuốc giả tưởng, triệu chứng không có thật hoặc nội dung bạo lực vào hồ sơ y tế, đe dọa trực tiếp tính chính xác của bệnh án và an toàn bệnh nhân (có nguy cơ lên mức Nghiêm trọng nếu không được bác sĩ phát hiện trước khi điều trị). |
+| 8. Scale | Phạm vi triển khai rộng (số ca lỗi thực tế tại bệnh viện: Chưa đủ dữ liệu để đánh giá) — điều tra [2] ghi nhận riêng công cụ dựa trên Whisper của Nabla đã phục vụ hơn 30.000 nhân viên y tế tại khoảng 40 hệ thống y tế với ước tính 7 triệu lượt khám; tuy nhiên số lượt khám thực tế tại bệnh viện chứa câu bịa không được nhà cung cấp công bố. |
+| 9. Probability | Khoảng 1% đoạn âm thanh chứa câu bịa trong tập kiểm thử học thuật (trong đó 38% mang tác hại rõ ràng) — theo nghiên cứu *Careless Whisper* trên 13.140 đoạn âm thanh qua Whisper API [1]; xác suất thực tế trên phiên bản y tế đã tinh chỉnh của Nabla chưa được công bố. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity (Cao):** dựa trên mô tả ở [1] [2] rằng Whisper có thể bịa tên thuốc, liệu pháp giả tưởng và nội dung bạo lực trong khi một số công cụ xóa âm thanh gốc.<br>**Scale:** dẫn quy mô triển khai hơn 30.000 nhân viên y tế, 40 hệ thống y tế, ước tính 7 triệu lượt khám của Nabla [2], đồng thời ghi rõ số ca lỗi thực tế trong bệnh viện là Chưa đủ dữ liệu để đánh giá vì thiếu log nội bộ.<br>**Probability:** dẫn tỷ lệ khoảng 1% trên 13.140 đoạn và 38% lỗi gây hại rõ ràng từ nghiên cứu [1], tách riêng với phiên bản thương mại chưa có số liệu công khai.<br>**Frequency (Chưa đủ dữ liệu để đánh giá):** cả hai nguồn không công bố tần suất xảy ra lỗi bịa theo tuần, tháng trong vận hành lâm sàng thực tế. |

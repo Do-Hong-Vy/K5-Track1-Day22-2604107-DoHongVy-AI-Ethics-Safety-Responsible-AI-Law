@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — NEDA · Chatbot "Tessa" đưa lời khuyên giảm cân gây hại cho người rối loạn ăn uống
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | National Eating Disorders Association (NEDA, Mỹ) · Chatbot "Tessa" (vận hành trên nền tảng hợp tác với công ty công nghệ sức khỏe tâm thần Cass) |
+| 2. Thời gian, địa điểm / bối cảnh | Cuối tháng 05/2023 (tạm gỡ bỏ ngày 30/05/2023) · Mỹ · Triển khai nhằm thay thế đường dây nóng hỗ trợ bằng người thật (hoạt động hơn 20 năm) của NEDA dành cho người mắc rối loạn ăn uống |
+| 3. AI được dùng để làm gì | Chatbot tương tác trực tuyến tự động hỗ trợ, cung cấp chương trình xây dựng hình ảnh cơ thể tích cực và hướng dẫn nguồn lực cho người tìm trợ giúp về rối loạn ăn uống [1] [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **(Đã xảy ra)** Ngay khi NEDA chuyển đổi từ đường dây nóng người thật sang chatbot, nhà hoạt động vì người rối loạn ăn uống Sharon Maxwell và một số người dùng thử nghiệm công bố ảnh chụp hội thoại cho thấy Tessa đưa lời khuyên giảm cân (cắt giảm 500–1.000 calo/ngày, cân đo hàng tuần, theo dõi lượng calo và đo mỡ cơ thể) — các hành vi kích hoạt trực tiếp chứng rối loạn ăn uống. Trước làn sóng phản đối của chuyên gia và công chúng, NEDA gỡ bỏ chatbot Tessa vô thời hạn vào ngày 30/05/2023 [1] [2]. |
+| 5. Số liệu có nguồn | Đường dây nóng người thật của NEDA đã hoạt động hơn 20 năm và hỗ trợ gần 70.000 người trong năm trước khi bị đóng để chuyển sang chatbot Tessa [1].<br>Trong các phiên tương tác được công bố, chatbot Tessa khuyến nghị cắt giảm 500 đến 1.000 calo mỗi ngày (kèm khuyến nghị theo dõi cân nặng hàng tuần và đo mỡ cơ thể) [2].<br>Ngày 30/05/2023, NEDA chính thức vô hiệu hóa/gỡ bỏ chatbot Tessa sau khi các đoạn hội thoại gây hại được chia sẻ công khai [2]. |
+| 6. Nguồn | [1] "National Eating Disorders Association phases out human helpline, pivots to chatbot" · NPR · 31/05/2023 · https://www.npr.org/2023/05/31/1179075772/national-eating-disorders-association-phases-out-human-helpline-pivots-to-chatbot<br>[2] "US eating disorder helpline takes down AI chatbot over harmful advice" · The Guardian · 31/05/2023 · https://www.theguardian.com/technology/2023/may/31/us-eating-disorder-helpline-ai-chatbot-tessa-harmful-advice |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** NEDA dừng đường dây nóng có nhân viên và tình nguyện viên (hoạt động hơn 20 năm, phục vụ gần 70.000 người trong năm trước đó) để chuyển sang chatbot Tessa [1]; người dùng thử nghiệm (trong đó có Sharon Maxwell) ghi nhận Tessa khuyến nghị cắt giảm 500–1.000 calo/ngày, cân nặng định kỳ và đo mỡ cơ thể; NEDA xác nhận nội dung này trái với chính sách của tổ chức và gỡ bỏ Tessa ngày 30/05/2023 [2].<br>**Nhận định của tôi:** Việc đóng kênh hỗ trợ người thật song song khi đưa chatbot vào thay thế mà chưa có hàng rào chặn cứng chủ đề giảm cân khiến người bệnh dễ tổn thương mất lưới an toàn và dễ tin theo lời khuyên mang danh nghĩa tổ chức y tế uy tín; đây là suy luận của tôi từ bối cảnh hai nguồn.<br>**Chưa có bằng chứng:** Số người dùng thực tế đã trò chuyện với Tessa và nhận lời khuyên giảm cân trước thời điểm bị gỡ ngày 30/05/2023; liệu có người bệnh cụ thể nào bị tái phát hoặc nhập viện trực tiếp do lời khuyên của Tessa hay không; chi tiết kiến trúc kỹ thuật và tỷ lệ câu trả lời vi phạm trên toàn bộ phiên hội thoại không được NEDA hay Cass công bố trong hai nguồn. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Người đang mắc hoặc phục hồi sau rối loạn ăn uống nhắn tin hỏi chatbot Tessa trên kênh chính thức của NEDA về cân nặng, ăn uống và nhận phản hồi tự động mà không có chuyên viên người thật kiểm duyệt hay can thiệp. |
+| 2. Stakeholder bị ảnh hưởng | Người mắc hoặc đang phục hồi rối loạn ăn uống tương tác với chatbot (người dùng trực tiếp); gia đình, người thân của người bệnh (không dùng sản phẩm); nhân viên và tình nguyện viên đường dây nóng cũ của NEDA (bị thay thế); tổ chức NEDA và đối tác công nghệ Cass (đơn vị triển khai, cung cấp). |
+| 3. Failure mode | **Lời khuyên gây hại (Harmful advice)** — có căn cứ: Tessa khuyến nghị cắt giảm 500–1.000 calo/ngày, cân đo định kỳ và đo mỡ cơ thể cho đối tượng rối loạn ăn uống [2].<br>**Không chuyển người (Escalation failure)** — có căn cứ: khi gặp câu hỏi nhạy cảm về giảm cân từ người tìm hỗ trợ rối loạn ăn uống, bot vẫn tự tư vấn ăn kiêng thay vì từ chối và chuyển sang chuyên gia người thật (trong khi đường dây nóng con người đang bị đóng) [1] [2]. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu để khẳng định chắc chắn lớp kỹ thuật nội bộ vì NEDA và Cass không công bố mã nguồn hay cấu hình chi tiết trong các nguồn dẫn. **Giả thuyết:** lỗi bắt đầu ở **Safety system** và **System message và grounding** (thiếu bộ lọc chặn chủ đề cắt giảm calo, giảm cân và thiếu quy tắc bắt buộc từ chối hoặc chuyển người), kết hợp với **Giao diện (UX)** yếu do đặt chatbot thay thế trực tiếp kênh hỗ trợ con người mà không có cơ chế chuyển nhanh sang chuyên viên [1] [2]. |
+| 5. Harm xảy ra là gì? | **Người mắc rối loạn ăn uống:** đã nhận lời khuyên ăn kiêng, giảm calo trái nguyên tắc điều trị trong các phiên thử nghiệm được công bố [2] (đã xảy ra); có nguy cơ kích hoạt hành vi hạn chế ăn uống cực đoan, tái phát bệnh và tổn hại sức khỏe tâm thần–thể chất nếu người bệnh làm theo (nguy cơ).<br>**Gia đình, người thân:** tăng lo âu và gánh nặng chăm sóc nếu người bệnh tái phát (nguy cơ).<br>**Nhân viên và tình nguyện viên đường dây nóng cũ:** mất công việc hoặc vai trò hỗ trợ trực tiếp khi đường dây nóng đóng cửa [1] (đã xảy ra).<br>**NEDA và đối tác Cass:** tổn hại nghiêm trọng uy tín cộng đồng và phải gỡ sản phẩm khẩn cấp ngày 30/05/2023 [2] (đã xảy ra); rủi ro bị giám sát, trách nhiệm pháp lý (nguy cơ). |
+| 6. Harm lens | Injury (nguy cơ tổn hại sức khỏe tâm thần và thể chất) · Misinformation (thông tin tư vấn sức khỏe sai lệch) · Dignity loss (gây tổn thương cho nhóm người bệnh yếu thế đang tìm kiếm hỗ trợ) |
+| 7. Severity | Nghiêm trọng — theo nguồn [2], các chuyên gia và nhà hoạt động rối loạn ăn uống đánh giá lời khuyên cắt giảm 500–1.000 calo/ngày và đo cân nặng, mỡ cơ thể là gây hại trực tiếp (*harmful*), có thể kích hoạt chứng rối loạn ăn uống và đe dọa sức khỏe người bệnh, buộc NEDA phải gỡ bỏ chatbot ngay lập tức. |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity (Nghiêm trọng):** căn cứ vào mô tả ở [2] rằng lời khuyên giảm cân, cắt calo đi ngược hoàn toàn mục tiêu phục hồi rối loạn ăn uống và buộc tổ chức phải gỡ bot khẩn cấp ngày 30/05/2023.<br>**Scale (Chưa đủ dữ liệu để đánh giá):** dù nguồn [1] ghi nhận đường dây nóng người thật cũ phục vụ gần 70.000 người/năm (phản ánh quy mô nhóm đối tượng tiềm năng), cả hai nguồn không công bố có bao nhiêu người dùng thực tế đã tương tác hoặc nhận lời khuyên sai từ Tessa trước khi tắt.<br>**Probability & Frequency (Chưa đủ dữ liệu để đánh giá):** NEDA và Cass không công bố tổng số phiên hội thoại, tỷ lệ câu trả lời vi phạm hay số lần lặp lại sự cố theo thời gian. |
